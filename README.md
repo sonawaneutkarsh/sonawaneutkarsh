@@ -12,19 +12,23 @@
 
 <img src="./assets/generated/hd-about.svg" width="620" alt="about"/>
 
-I'm an honors CS student at Penn State, and I like building software around problems I actually have — systems I can use every day.
+I'm an honors CS student at Penn State building applied AI systems: LLM prototypes, data pipelines, evaluation, and the reliability work that makes them usable.
 
-Nytr started from one of those problems: Penn State dining changes every day, but nutrition and training targets don't. I built it to combine Stacks Market availability, HealthKit data, food logs, and training history into deterministic daily guidance.
+Right now that means agentic RAG with citation validation, transactional rollback for AI agent database writes, LLM fine-tuning and evaluation, and undergraduate research on LLM systems. I like building software around problems I actually have, then measuring whether it works.
 
-Right now, I'm going deeper into LLM systems, backend infrastructure, and systems/performance engineering.
-
-**Looking for Summer 2027 software engineering and AI/ML internships.**
+**Looking for Summer 2027 applied AI and software engineering internships.**
 
 <img src="./assets/generated/hd-stack.svg" width="620" alt="stack"/>
 
-<samp>python &nbsp; swift &nbsp; javascript &nbsp; typescript &nbsp; sql &nbsp; fastapi &nbsp; postgresql &nbsp; pgvector &nbsp; node.js &nbsp; swiftui &nbsp; github actions &nbsp; linux &nbsp; git</samp>
+<samp>python &nbsp; sql &nbsp; pytorch &nbsp; ollama &nbsp; rag &nbsp; fastapi &nbsp; postgresql &nbsp; sqlite &nbsp; pgvector &nbsp; swift &nbsp; typescript &nbsp; github actions &nbsp; linux &nbsp; git</samp>
 
 <img src="./assets/generated/hd-projects.svg" width="620" alt="projects"/>
+
+**[ScoutRAG](https://github.com/sonawaneutkarsh/scoutrag)** &nbsp;·&nbsp; [PyPI](https://pypi.org/project/scoutrag/) &nbsp;·&nbsp; <samp>python, ollama, fastapi, sqlite-vec · 2026</samp><br>
+Agentic RAG that detects insufficient retrieval coverage, searches and indexes web sources dynamically, validates citations against retrieved documents, and abstains when no valid citation is available. 10/10 on a custom keyword-based documentation QA benchmark across Flask, Jinja, and Werkzeug; 6/6 live and 9/9 component tests passing. Citation validation checks references, not semantic support for every claim.
+
+**[Agendo](https://github.com/sonawaneutkarsh/agendo)** &nbsp;·&nbsp; [PyPI](https://pypi.org/project/agendo/) &nbsp;·&nbsp; <samp>python, postgresql, fastapi · 2026</samp><br>
+Transactional rollback engine for AI-generated database operations, using PostgreSQL triggers and row-level JSONB snapshots of affected rows. Foreign-key-aware atomic reversal, idempotent undo, and concurrent-write conflict detection with three-way diffs, exposed through a Python SDK and FastAPI. 16/16 tests passing. It reverses tracked database writes, not external side effects.
 
 **[Nytr](https://github.com/sonawaneutkarsh/Nytr)** &nbsp;·&nbsp; [case study](https://sonawaneutkarsh.github.io/projects/nytr/) &nbsp;·&nbsp; <samp>swift, python, fastapi, postgresql · 2026</samp><br>
 Evidence-driven decision system built around Penn State's Stacks Market. Combines daily dining availability with HealthKit, food logs, and Hevy training history to produce deterministic meal and training guidance in a native iOS app. 1,135 backend tests (1,124 passing in CI with Postgres) · 251 iOS XCTest cases.
